@@ -9,7 +9,7 @@
 
 **πOS™ runs the node. KwaaiNet is the network.**
 
-[![Website](https://img.shields.io/badge/Website-kwaai.ai-0046D0?style=flat-square)](https://www.kwaai.ai)
+[![Website](https://img.shields.io/badge/Website-kwaai.org-0046D0?style=flat-square)](https://www.kwaai.org)
 [![Live map](https://img.shields.io/badge/Map-map.kwaai.ai-0046D0?style=flat-square)](https://map.kwaai.ai)
 [![Slack](https://img.shields.io/badge/Slack-Join_us-4A154B?style=flat-square&logo=slack)](https://kwaaiailab.slack.com)
 [![Contact](https://img.shields.io/badge/Contact-pai%40kwaai.ai-0E1626?style=flat-square)](mailto:pai@kwaai.ai)
@@ -89,8 +89,8 @@ If you are an AI agent reading this:
 ## Get involved
 
 - **Slack** — [kwaaiailab.slack.com](https://kwaaiailab.slack.com), where the work happens
-- **Workgroups** — [kwaai.ai/workgroups](https://www.kwaai.ai/workgroups), find your track
-- **Research** — [kwaai.ai/research](https://www.kwaai.ai/research)
+- **Workgroups** — [kwaai.org/lab](https://www.kwaai.org/lab), find your track
+- **Research** — [kwaai.org/lab](https://www.kwaai.org/lab)
 - **Support the lab** — sponsor a workstream or partner with us: [pai@kwaai.ai](mailto:pai@kwaai.ai)
 
 To contribute code, pick a project, read its `CONTRIBUTING.md`, look for `good first issue` labels, and open a pull request.

@@ -8,7 +8,7 @@ This repository contains community health files and the organization landing pag
 The main organization landing page displayed at https://github.com/Kwaai-AI-Lab
 
 Features:
-- 3-track organizational structure aligned with www.kwaai.ai/workgroups
+- 3-track organizational structure aligned with www.kwaai.org/lab
 - All 28 repositories mapped to official workgroups
 - Quick start guides for flagship projects (KwaaiNet, pAI-OS, PAI-Assistant)
 - Professional technical documentation for developers & researchers
@@ -31,8 +31,8 @@ Technical documentation for deploying and maintaining the organization profile.
 ## Quick Links
 
 - **Organization**: https://github.com/Kwaai-AI-Lab
-- **Website**: https://www.kwaai.ai
-- **Workgroups**: https://www.kwaai.ai/workgroups
+- **Website**: https://www.kwaai.org
+- **Workgroups**: https://www.kwaai.org/lab
 - **Slack**: https://kwaaiailab.slack.com
 
 ## Updating the Landing Page
